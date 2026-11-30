@@ -12,9 +12,9 @@ class LibroSerializer(serializers.ModelSerializer):
         model = Libro
         fields = [
             "id", "titulo", "autor", "autor_nombre", "isbn", "anio_publicacion",
-            "paginas", "estado", "calificacion", "creado_en",
+            "paginas", "estado", "calificacion", "creado_en", "version",
         ]
-        read_only_fields = ["id", "creado_en"]
+        read_only_fields = ["id", "creado_en", "version"]
 
     def validate_titulo(self, value):
         value = value.strip()
